@@ -1,1 +1,1 @@
-Welcome to the best wiki on the fkin world!!!11!1!
+Welcome to the best ekelia wiki on the world!!1
