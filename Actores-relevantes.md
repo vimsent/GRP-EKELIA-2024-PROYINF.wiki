@@ -9,3 +9,8 @@ Al momento de desarrollar la herramienta que permita modificar datos relacionado
 -Desarrollador del software: Finalmente, el equipo del team 'EKELIA' se nos puede posicionar como los actores encargados del diseño, desarrollo y mantencion del software a proveer para el procesamiento de imagenes. lo mas importante de nosotros como acotres es poder cumplir tanto con las expectativas y necesidades propuestas por el cliente, como la claridad de la informacion a mostrar a los pacientes.
 
 Frente a los actores expuestos, se pueden plantear las futuras actividades de desarrollo que permitirán satisfacer las necesidades del cliente y del paciente, al tiempo que cumple con los requisitos de las instituciones médicas en términos de seguridad y compatibilidad.
+
+
+***
+Diagrama de contexto:
+![Diagrama Contexto](https://github.com/vimsent/GRP-EKELIA-2024-PROYINF/assets/49403574/ef3e432c-f287-458e-bbf0-baea7e1254ed)
