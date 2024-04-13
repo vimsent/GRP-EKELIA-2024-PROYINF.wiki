@@ -14,3 +14,6 @@ Frente a los actores expuestos, se pueden plantear las futuras actividades de de
 ***
 Diagrama de contexto:
 ![Diagrama Contexto](https://github.com/vimsent/GRP-EKELIA-2024-PROYINF/assets/49403574/ef3e432c-f287-458e-bbf0-baea7e1254ed)
+***
+Modelo de dominio:
+![ModeloDominio](https://github.com/vimsent/GRP-EKELIA-2024-PROYINF/assets/49403574/ed85a6e9-f286-4cf0-8b56-2ebda2795ab3)
