@@ -6,8 +6,6 @@ Al momento de desarrollar la herramienta que permita modificar datos relacionado
 
 -Instituciones médicas: Aqui pueden ser considerados Hospitales, clínicas y centros de salud donde se implementará el programa. El motivo por el cual se consideran es porque pueden proporcionar información sobre los requisitos de integración con sistemas existentes, políticas de seguridad de datos y necesidades de capacitación para el personal.
 
--Desarrollador del software: Finalmente, el equipo del team 'EKELIA' se nos puede posicionar como los actores encargados del diseño, desarrollo y mantencion del software a proveer para el procesamiento de imagenes. lo mas importante de nosotros como acotres es poder cumplir tanto con las expectativas y necesidades propuestas por el cliente, como la claridad de la informacion a mostrar a los pacientes.
-
 Frente a los actores expuestos, se pueden plantear las futuras actividades de desarrollo que permitirán satisfacer las necesidades del cliente y del paciente, al tiempo que cumple con los requisitos de las instituciones médicas en términos de seguridad y compatibilidad.
 
 
