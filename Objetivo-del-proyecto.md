@@ -1,4 +1,4 @@
-Objetivo: Desarrollo de herramienta de manipulación de imágenes DICOM, para una visualización integra de datos e imagenes de los exámenes médicos mediante la manipulación digital de colores.
+Objetivo: Desarrollo de herramienta de manipulación de imágenes DICOM obtenidas mediante exámenes médicos, para una visualización integra de datos e imágenes, que mediante la manipulación de estas permita y apoye al profesional médico para un mejor análisis.
 
 Nuestro proyecto será el desarrollo de 3 tópicos de la manipulación de imagen:
 
