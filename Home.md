@@ -3,7 +3,7 @@ En esta wiki se documentarán los avances realizados para llevar a cabo el proye
 
 ## Hito 2
 - Se crearon 3 de las principales historias de usuarios, que se encuentran en el apartado **issues** del repositorio, estas recolectan la información de los requerimientos del cliente junto a los criterios de aceptación que nos van a permitir saber si estas se implementan de forma satisfactoria en el producto final. 
-- Creación de un prototipo no funcional en figma como un primer acercamiento a como se podría ver la interfaz y alguna de las opciones que tendría el producto final.
+- Creación de un prototipo no funcional en figma como un primer acercamiento a como se podría ver la interfaz y alguna de las opciones que tendría el producto final. También se agregó a la wiki en [Prototipo de interfaz usuario](https://github.com/vimsent/GRP-EKELIA-2024-PROYINF/wiki/Prototipo-interfaz-de-usuario.)
 - Corrección de errores en el la versión Hito1
 ## Hito 1
 En este primer hito se plantean los objetivos y la forma de entender el problema a abordar mediante el levantamiento de evidencia, para así lograr un punto de partida solido y prevenir dificultades como ambigüedades o desacuerdos entre las partes.
