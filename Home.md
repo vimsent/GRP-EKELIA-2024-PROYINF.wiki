@@ -4,7 +4,7 @@ En esta wiki se documentarán los avances realizados para llevar a cabo el proye
 ## Hito 3
 - Se incluyen la sección [Diagramas de Secuencia](https://github.com/vimsent/GRP-EKELIA-2024-PROYINF/wiki/Diagramas-de-Secuencia) en la que se presentan los mismos para cada una de las Historias de Usuario.
 - Se crea la sección [Modelo-Vista-Controlador](https://github.com/vimsent/GRP-EKELIA-2024-PROYINF/wiki/Modelo-MVC) en la que se presenta un diagrama y se explica como será implementado.
-- Se escoge el framework **React** y se agrega al [README](https://github.com/vimsent/GRP-EKELIA-2024-PROYINF) que se encuentra en la sección de Code del repositorio la información respecto a la elección y sobre como ejecutar de forma preliminar el software
+- Se escoge el framework **React** y se agrega al [README](https://github.com/vimsent/GRP-EKELIA-2024-PROYINF) la información respecto a la elección y sobre como ejecutar de forma preliminar el software
 
 ## Hito 2
 - Se crearon 3 de las principales historias de usuarios, que se encuentran en el apartado **issues** del repositorio, estas recolectan la información de los requerimientos del cliente junto a los criterios de aceptación que nos van a permitir saber si estas se implementan de forma satisfactoria en el producto final. 
