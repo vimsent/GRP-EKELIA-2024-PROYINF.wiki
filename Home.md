@@ -2,6 +2,7 @@
 En esta wiki se documentarán los avances realizados para llevar a cabo el proyecto junto a la información relevante y consideraciones para la solución que se ofrecerá al cliente.
 
 ## Hito 3
+- Se implementa de forma parcial la Historia de usuario 2: Imagen en negativo.
 - Se incluyen la sección [Diagramas de Secuencia](https://github.com/vimsent/GRP-EKELIA-2024-PROYINF/wiki/Diagramas-de-Secuencia) en la que se presentan los mismos para cada una de las Historias de Usuario.
 - Se crea la sección [Modelo-Vista-Controlador](https://github.com/vimsent/GRP-EKELIA-2024-PROYINF/wiki/Modelo-MVC) en la que se presenta un diagrama y se explica como será implementado.
 - Se escoge el framework **React** y se agrega al [README](https://github.com/vimsent/GRP-EKELIA-2024-PROYINF) la información respecto a la elección y sobre como ejecutar de forma preliminar el software
