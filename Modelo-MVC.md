@@ -5,6 +5,7 @@ Para el diseño del software encargado del procesamiento de imágenes médicas, 
 # Modelo: 
 
 El modelo de nuestro proyecto son los elementos que permiten manipular y gestionar la información almacenada por el software, que correspondería a la base de datos de nuestro sistema. Es por esto que resulta fundamental tener un modelo que sea capaz de tanto acceder como interactuar de forma correcta con el directorio donde se almacenan los datos. 
+
 ![modelo](https://github.com/vimsent/GRP-EKELIA-2024-PROYINF/assets/166526948/29e4408e-4fe6-457e-bf33-426fe01d8902)
 
 
