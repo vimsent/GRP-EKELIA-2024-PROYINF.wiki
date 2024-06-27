@@ -10,7 +10,7 @@ Solicitud de Autenticación: El usuario envía sus credenciales (nombre de usuar
 Validación de Credenciales: Orthanc valida las credenciales y, si son correctas, genera un token de autenticación.
 Recepción del Token: El token se envía de vuelta al cliente, que lo almacenará para futuras solicitudes.
 Uso del Token: Para acceder a las imágenes médicas y otras funcionalidades protegidas, el cliente debe incluir el token en las cabeceras de las solicitudes HTTP.
-![img](https://drive.google.com/file/d/134ioYvBw6LWG5JGB_FdAaqM3R4QmN7JF/view?usp=sharing)
+![img_analisis_hito5](https://github.com/vimsent/GRP-EKELIA-2024-PROYINF/assets/166526948/075c26ae-9d45-4df1-b2aa-dae912085e49)
 
 Gestión de Sesiones: Se implementó un sistema de gestión de sesiones para mantener a los usuarios autenticados y gestionar su tiempo de sesión, asegurando que las sesiones expiradas requieran una nueva autenticación.
 
