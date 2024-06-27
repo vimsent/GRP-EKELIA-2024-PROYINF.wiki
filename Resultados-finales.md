@@ -20,10 +20,10 @@ Cumplimiento de Objetivos
 - Rendimiento y Tiempo de Respuesta: Se logró un rendimiento adecuado con tiempos de respuesta cortos, mejorando la experiencia del usuario.
 - Compatibilidad y Escalabilidad: El software es compatible con diversos sistemas operativos y puede escalarse según las necesidades de diferentes centros médicos.
 
-_____**Evaluación del Proyecto**_____
+**Evaluación del Proyecto**
 
-El proyecto fue un éxito, logrando cumplir con todos los objetivos planteados. Los principales puntos que influyeron en el resultado positivo incluyen:
+El proyecto logró cumplir con la mayoría de objetivos planteados. Los principales puntos que influyeron en el resultado positivo incluyen:
 
-Buena Comunicación y Colaboración: La comunicación efectiva y la colaboración dentro del equipo fueron fundamentales para resolver problemas y avanzar en el desarrollo.
-Pruebas de Usuario y Retroalimentación: Las pruebas de usuario con profesionales médicos proporcionaron valiosa retroalimentación que se utilizó para mejorar la interfaz y las funcionalidades.
-Elección Adecuada de Herramientas y Tecnologías.
+- Buena Comunicación y Colaboración: La comunicación efectiva y la colaboración dentro del equipo fueron fundamentales para resolver problemas y avanzar en el desarrollo.
+- Pruebas de Usuario y Retroalimentación: Las pruebas de usuario con profesionales médicos proporcionaron valiosa retroalimentación que se utilizó para mejorar la interfaz y las funcionalidades.
+- Elección Adecuada de Herramientas y Tecnologías.
