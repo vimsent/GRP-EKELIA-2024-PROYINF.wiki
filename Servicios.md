@@ -1,6 +1,6 @@
 Para el desarrollo de la funcionalidad de inicio de sesión y la gestión de imágenes médicas, se utilizó la API Orthanc. A continuación, se documenta el proceso para utilizar esta API en nuestra página web.
 
-### ## # Uso de la API Orthanc para Inicio de Sesión
+### Uso de la API Orthanc para Inicio de Sesión
 
 Configuración de Orthanc: Primero, se debe configurar el servidor Orthanc para permitir las conexiones desde la aplicación web. Esto incluye la configuración de usuarios y permisos necesarios para acceder a las imágenes médicas.
 
