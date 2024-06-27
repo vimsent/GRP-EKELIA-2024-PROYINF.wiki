@@ -2,13 +2,13 @@
 Resultados Finales
 En esta sección documentaremos los logros alcanzados, el cumplimiento de los objetivos planteados y una evaluación del éxito del proyecto del equipo Los Skeliers.
 
-Aspectos Trabajados
+**Aspectos Trabajados**
 
-Desarrollo de Herramientas de Manipulación de Imágenes DICOM: Se implementaron tres funciones principales:
+- Desarrollo de Herramientas de Manipulación de Imágenes DICOM: Se implementaron tres funciones principales:
 
 - - Cambio de Contraste: Se desarrolló un algoritmo eficiente que permite ajustar el contraste de las imágenes médicas, resaltando detalles importantes para mejorar la visualización.
-- Cambio al Negativo: Se creó una herramienta que convierte las imágenes a su versión negativa, invirtiendo los colores para facilitar el análisis visual por parte del profesional médico.
-- Diversificación de Mapas de Colores: Se implementó la capacidad de aplicar diferentes mapas de colores a las imágenes, ofreciendo al usuario varias opciones para visualizar y comprender mejor la información.
+- - Cambio al Negativo: Se creó una herramienta que convierte las imágenes a su versión negativa, invirtiendo los colores para facilitar el análisis visual por parte del profesional médico.
+- - Diversificación de Mapas de Colores: Se implementó la capacidad de aplicar diferentes mapas de colores a las imágenes, ofreciendo al usuario varias opciones para visualizar y comprender mejor la información.
 - Desarrollo de Interfaz de Usuario: Se creó una interfaz intuitiva y fácil de usar, basada en un prototipo inicial en Figma, que permite a los médicos navegar por las diferentes herramientas y funcionalidades del software.
 
 - Integración con la API Orthanc: Se logró una integración efectiva con la API Orthanc para la gestión de imágenes médicas y la autenticación de usuarios, permitiendo que doctores y pacientes inicien sesión y accedan a sus radiografías.
