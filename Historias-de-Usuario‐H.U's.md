@@ -11,4 +11,4 @@
 - **Descripción:** Como usuario, quiero poder navegar entre diferentes imágenes DICOM dentro de una serie, para poder comparar y analizar imágenes fácilmente.
 - **Criterios de aceptación:**
 1. Dado que el usuario tiene múltiples imágenes DICOM cargadas, cuando navega utilizando las flechas de navegación o un control deslizante, entonces debe cambiar la imagen mostrada en la vista principal.
-2.- Dado que una imagen está activa, cuando el usuario la selecciona, entonces debe mostrarse en la vista principal y las imágenes anteriores y siguientes deben ser accesibles como miniaturas.
+2. Dado que una imagen está activa, cuando el usuario la selecciona, entonces debe mostrarse en la vista principal y las imágenes anteriores y siguientes deben ser accesibles como miniaturas.
