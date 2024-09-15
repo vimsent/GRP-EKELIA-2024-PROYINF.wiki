@@ -6,7 +6,7 @@
 - 2. Dado que las imágenes DICOM están cargadas, cuando el usuario navega a través de ellas, entonces deben ser visibles en el visor y poder ser manipuladas.
 
 
-### HU002 - Navegación entre Imágenes DICOM
+## HU002 - Navegación entre Imágenes DICOM
 
 Descripción: Como usuario, quiero poder navegar entre diferentes imágenes DICOM dentro de una serie, para poder comparar y analizar imágenes fácilmente.
 Criterios de aceptación:
