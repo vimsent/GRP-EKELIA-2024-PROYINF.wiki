@@ -1,11 +1,3 @@
-### HU001 - Carga de Imágenes DICOM desde ZIP
-
-**Descripción:** Como usuario, quiero poder cargar un archivo ZIP que contenga múltiples imágenes DICOM, para que pueda ver todas las imágenes de una vez y facilitar la visualización de series de imágenes.
-
-**Criterios de aceptación:**
-- Dado que el usuario selecciona un archivo ZIP, cuando se sube el archivo, entonces el sistema debe extraer todas las imágenes DICOM y cargarlas en la interfaz.
-- Dado que las imágenes DICOM están cargadas, cuando el usuario navega a través de ellas, entonces deben ser visibles en el visor y poder ser manipuladas.
-
 ### Descomposición de Tareas
 
 1. **Implementación de la Función de Carga de ZIP**
