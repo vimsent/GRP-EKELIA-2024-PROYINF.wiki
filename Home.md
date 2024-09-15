@@ -3,7 +3,7 @@ En esta wiki se documentarán los avances realizados para llevar a cabo el proye
 
 
 ## Hito 2
-Este hito se centra en actualizar los artefactos del proyecto base, considerando los nuevos requerimientos proporcionados por el cliente. Se ajustan los objetivos y criterios de éxito del proyecto, actores relevantes, diagramas de contexto, y el modelo de dominio en base a los cambios identificados. Además, se añaden cinco nuevas historias de usuario, destacando una de mayor prioridad que ha sido implementada en el código. Esta actualización permite asegurar que el proyecto avanza alineado con las nuevas necesidades y mejoras identificadas, brindando un mayor valor para los usuarios.
+Este hito se centra en actualizar los artefactos del proyecto base, considerando los nuevos requerimientos proporcionados por el cliente. Se ajustan los objetivos y criterios de éxito del proyecto, actores relevantes, diagramas de contexto, y el modelo de dominio en base a los cambios identificados. Además, se añaden cinco nuevas historias de usuario, destacando [una de mayor prioridad que ha sido implementada en el código](https://github.com/vimsent/GRP-EKELIA-2024-PROYINF/issues/4). Esta actualización permite asegurar que el proyecto avanza alineado con las nuevas necesidades y mejoras identificadas, brindando un mayor valor para los usuarios.
 
 * [Actualización de Objetivos y Criterios de Éxito.](https://github.com/vimsent/GRP-EKELIA-2024-PROYINF/wiki/Criterios-de-exito.)
 * [Actualización de Objetivos.](https://github.com/vimsent/GRP-EKELIA-2024-PROYINF/wiki/Objetivo-del-proyecto)
