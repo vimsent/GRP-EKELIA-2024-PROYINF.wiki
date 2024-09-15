@@ -26,3 +26,10 @@
 - **Criterios de aceptación:**
  - 1. Dado que el cliente ha subido un archivo DICOM, cuando el cliente selecciona la opción para ver la información de la cabecera, entonces el sistema debe mostrar un panel o ventana con todos los detalles relevantes de la cabecera del archivo.
  - 2. Dado que la información de la cabecera está visible, cuando el cliente navega por los distintos campos, entonces la información debe ser fácilmente legible y organizada en secciones como datos del paciente, datos del estudio, y parámetros de la imagen.
+
+## HU003 - Visualización en MPR 2D de Imágenes DICOM
+
+- **Descripción:** Como usuario, quiero poder visualizar imágenes DICOM en un modelo 2D MPR (Multi-Planar Reconstruction), para obtener una vista detallada y específica de las secciones transversales de los datos médicos desde diferentes ángulos.
+- **Criterios de aceptación:**
+ - 1. Dado que las imágenes DICOM están cargadas, cuando el usuario selecciona la opción de visualización en MPR 2D, entonces el sistema debe generar y mostrar tres vistas transversales (axial, coronal y sagital) de las imágenes.
+ - 2. Dado que las vistas en MPR 2D están visibles, cuando el usuario interactúa con ellas, entonces debe poder ajustar el rango de corte, cambiar la posición de las secciones y navegar entre las diferentes vistas para examinar las imágenes desde diferentes ángulos.
