@@ -12,4 +12,4 @@ Este hito se enfoca en realizar una retrospectiva del proyecto base del semestre
 En este nuevo Hito consideramos los nuevos requisitos del proyecto y los integramos en las siguientes secciones del foro:
 * [Actores Relevantes](https://github.com/vimsent/GRP-EKELIA-2024-PROYINF/wiki/Actores-relevantes)
 * [Criterios de exito](https://github.com/vimsent/GRP-EKELIA-2024-PROYINF/wiki/Criterios-de-exito.)
-* [Historias de Usuario](https://github.com/vimsent/GRP-EKELIA-2024-PROYINF/wiki/Historias-de-Usuario%E2%80%90H.U's=
+* [Historias de Usuario](https://github.com/vimsent/GRP-EKELIA-2024-PROYINF/wiki/Historias-de-Usuario%E2%80%90H.U's)
