@@ -13,9 +13,16 @@
  - 1. Dado que el usuario tiene múltiples imágenes DICOM cargadas, cuando navega utilizando las flechas de navegación o un control deslizante, entonces debe cambiar la imagen mostrada en la vista principal.
  - 2. Dado que una imagen está activa, cuando el usuario la selecciona, entonces debe mostrarse en la vista principal y las imágenes anteriores y siguientes deben ser accesibles como miniaturas.
 
-##HU004 - Aplicación de Filtros y Herramientas de Medición
+## HU003 - Aplicación de Filtros y Herramientas de Medición
 
 - **Descripción:** Como usuario, quiero aplicar filtros y herramientas de medición a las imágenes DICOM, para realizar un análisis más detallado y preciso.
 - **Criterios de aceptación:**
  - 1. Dado que una imagen DICOM está cargada, cuando el usuario selecciona un filtro (e.g., ajuste de contraste, negativo), entonces el filtro debe aplicarse a la imagen mostrada.
  - 2. Dado que el usuario activa una herramienta de medición, cuando mide áreas o longitudes en la imagen, entonces las medidas deben ser mostradas y guardadas en la interfaz.
+
+## HU004 - Visualización de Información de la Cabecera del Archivo DICOM
+
+- **Descripción:** Como cliente, quiero poder visualizar la información de la cabecera del archivo DICOM que he subido, para poder obtener detalles específicos sobre los datos médicos y el origen de las imágenes.
+- **Criterios de aceptación:**
+ - 1. Dado que el cliente ha subido un archivo DICOM, cuando el cliente selecciona la opción para ver la información de la cabecera, entonces el sistema debe mostrar un panel o ventana con todos los detalles relevantes de la cabecera del archivo.
+ - 2. Dado que la información de la cabecera está visible, cuando el cliente navega por los distintos campos, entonces la información debe ser fácilmente legible y organizada en secciones como datos del paciente, datos del estudio, y parámetros de la imagen.
