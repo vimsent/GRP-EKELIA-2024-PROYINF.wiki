@@ -3,9 +3,9 @@
 - **Estado actual:** Implementación inicial
 - **Objetivo siguiente:** Sistema usable
 - **Medidas:**
- - 1. Completar la visualización 3D y herramientas de medición anatómica.
- - 2. Validar con usuarios médicos.
- - 3. Optimizar la interfaz.
+  1. Completar la visualización 3D y herramientas de medición anatómica.
+  2. Validar con usuarios médicos.
+  3. Optimizar la interfaz.
 
 ### Trabajo
 
