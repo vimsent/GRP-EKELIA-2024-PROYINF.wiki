@@ -16,7 +16,8 @@
 
 - **Estado actual:** Iniciado
 - **Justificación:** Planificación avanzada, implementación de nuevas funcionalidades.
-Sistema de Software
 
-Estado actual: Implementación inicial
-Justificación: Funcionalidades 2D listas, pero aún falta la visualización 3D.
+###Sistema de Software
+
+- **Estado actual:** Implementación inicial
+- **Justificación:** Funcionalidades 2D listas, pero aún falta la visualización 3D.
