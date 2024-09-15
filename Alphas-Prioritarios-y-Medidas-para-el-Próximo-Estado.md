@@ -21,8 +21,8 @@
 - **Estado actual:** Identificados parcialmente
 - **Objetivo siguiente:** Requisitos completados
 - **Medidas:**
-1.- Reunir más detalles sobre la visualización 3D.
-2.- Ajustar los requisitos según las pruebas con usuarios médicos.
+ -1.- Reunir más detalles sobre la visualización 3D.
+ -2.- Ajustar los requisitos según las pruebas con usuarios médicos.
 
 ### Forma de Trabajo
 
