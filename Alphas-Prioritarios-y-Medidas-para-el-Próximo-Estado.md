@@ -29,5 +29,5 @@
 - **Estado actual:** Método de trabajo en proceso
 - **Objetivo siguiente:** Método de trabajo consolidado
 - **Medidas:**
-1.- Implementar Scrum/Kanban.
-2.- Realizar reuniones de seguimiento regulares.
+ - 1. Implementar Scrum/Kanban.
+ - 2.Realizar reuniones de seguimiento regulares.
