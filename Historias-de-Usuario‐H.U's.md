@@ -11,14 +11,14 @@
    - **Descripción:** Desarrollar una función que permita al usuario seleccionar un archivo ZIP y que extraiga todas las imágenes DICOM contenidas en el archivo.
    - **Tiempo estimado:** 2 horas
    - **Registro en Repositorio:**
-     - **Issue:** [HU001 - Implementación de la Función de Carga de ZIP](#)
+     - **Issue:** [HU001 - Implementación de la Función de Carga de ZIP](https://github.com/vimsent/GRP-EKELIA-2024-PROYINF/issues/4#issuecomment-2351793924)
      - **Comentario:** Desarrollada la función para seleccionar y extraer imágenes DICOM desde un archivo ZIP. Tiempo empleado: 4 horas.
 
 2. **Desarrollo de la Interfaz de Usuario para la Carga de ZIP**
    - **Descripción:** Crear un componente en la interfaz de usuario que permita al usuario seleccionar y subir un archivo ZIP, con mensajes claros y retroalimentación durante el proceso de carga.
    - **Tiempo estimado:** 3 horas
    - **Registro en Repositorio:**
-     - **Issue:** [HU001 - Desarrollo de la Interfaz de Usuario para la Carga de ZIP](#)
+     - **Issue:** [HU001 - Desarrollo de la Interfaz de Usuario para la Carga de ZIP](https://github.com/vimsent/GRP-EKELIA-2024-PROYINF/issues/4#issuecomment-2351794416)
      - **Comentario:** Implementada la interfaz para la selección y carga del archivo ZIP con mensajes de retroalimentación. Tiempo empleado: 3 horas.
 
 3. **Integración de la Carga de Imágenes DICOM en la Interfaz**
