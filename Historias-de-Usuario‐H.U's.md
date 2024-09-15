@@ -25,7 +25,7 @@
    - **Descripción:** Integrar la función de carga de ZIP con la interfaz existente para que las imágenes extraídas se muestren en el visor y puedan ser manipuladas.
    - **Tiempo estimado:** 2 horas
    - **Registro en Repositorio:**
-     - **Issue:** [HU001 - Integración de la Carga de Imágenes DICOM en la Interfaz](#)
+     - **Issue:** [HU001 - Integración de la Carga de Imágenes DICOM en la Interfaz](https://github.com/vimsent/GRP-EKELIA-2024-PROYINF/issues/4#issuecomment-2351795539)
      - **Comentario:** Integrada la carga de imágenes DICOM extraídas del archivo ZIP con el visor existente. Tiempo empleado: 3 horas.
 
 4. **Implementación de Navegación y Manipulación de Imágenes**
