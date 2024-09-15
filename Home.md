@@ -1,4 +1,4 @@
-# Wiki Grupo Los Skeliers
+# Wiki Bulcanizaciones Gomes hmnos e hijos y nietos
 En esta wiki se documentarán los avances realizados para llevar a cabo el proyecto junto a la información relevante y consideraciones para la solución que se ofrecerá al cliente.
 
 ## Hito 3
