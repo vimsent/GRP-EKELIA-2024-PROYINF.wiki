@@ -7,3 +7,9 @@ Este hito se enfoca en realizar una retrospectiva del proyecto base del semestre
 * [Autoevaluación del Estado del Proyecto (Basado en SEMAT)](https://github.com/vimsent/GRP-EKELIA-2024-PROYINF/wiki/Autoevaluación-del-Estado-del-Proyecto-(Basado-en-SEMAT))
 * [Alphas Prioritarios y Medidas para el Próximo Estado](https://github.com/vimsent/GRP-EKELIA-2024-PROYINF/wiki/Alphas-Prioritarios-y-Medidas-para-el-Próximo-Estado)
 * [Riesgos Identificados](https://github.com/vimsent/GRP-EKELIA-2024-PROYINF/wiki/Riesgos-Identificados)
+
+## Hito 2 
+En este nuevo Hito consideramos los nuevos requisitos del proyecto y los integramos en las siguientes secciones del foro:
+* [Actores Relevantes](https://github.com/vimsent/GRP-EKELIA-2024-PROYINF/wiki/Actores-relevantes)
+* [Criterios de exito](https://github.com/vimsent/GRP-EKELIA-2024-PROYINF/wiki/Criterios-de-exito.)
+* [Historias de Usuario](https://github.com/vimsent/GRP-EKELIA-2024-PROYINF/wiki/Historias-de-Usuario%E2%80%90H.U's=
