@@ -1,13 +1,20 @@
-Funcionalidad completa: Nuestra herramienta debe ser capaz de cumplir todo lo establecido.
+### Funcionalidad completa: 
+Nuestra herramienta debe ser capaz de cumplir con todas las funcionalidades establecidas, incluyendo la carga de imágenes DICOM desde un archivo ZIP y la navegación fluida entre ellas.
 
-Interfaz intuitiva: Una interfaz que sea entendible y fácil de usar para el usuario.
+### Interfaz intuitiva: 
+La interfaz debe ser comprensible y fácil de usar, permitiendo una navegación eficiente entre las imágenes DICOM para simular un modelado 3D (o 2D).
 
-Rendimiento y tiempo de respuesta adecuados: Se espera que tenga tiempos de respuesta cortos para una mayor inmersión en el uso y comodidad del usuario.
+### Rendimiento y tiempo de respuesta adecuados: 
+Se espera que el sistema maneje eficientemente grandes volúmenes de imágenes, asegurando tiempos de respuesta cortos para mejorar la experiencia del usuario.
 
-Compatibilidad con diferentes SO y escalabilidad: Cada centro médico y clínica cuenta con diversos sistemas operativos y versiones de estos por cada PC, por ende nuestro programa debe ser capaz de ser ejecutado en estos y poder escalar en las necesidades de cada contexto.
+### Compatibilidad y escalabilidad: 
+La herramienta debe ser compatible con distintos sistemas operativos y poder escalar según las necesidades específicas de cada contexto clínico.
 
-Seguridad y confidencialidad: Al manejar datos sensibles y privados de personas y centros médicos, debemos cumplir y garantizar todos los protocolos de seguridad vigentes.
+### Seguridad y confidencialidad: 
+El sistema debe manejar datos sensibles con protocolos de seguridad adecuados para garantizar la protección de la información médica.
 
-Adaptación y adopción: Nuestra herramienta llega a un mercado donde ya existen otras alternativas, y como todo producto, se planea que sea usada y adquirida, por ende sabremos que nuestro proyecto ha sido exitoso cuando diversos clientes nos adopten como herramienta.
+### Adaptación y adopción: 
+El éxito del proyecto se medirá por su adopción en el mercado, considerando la existencia de soluciones alternativas y ofreciendo mejoras clave.
 
-Cumplimiento de plazo: Al ser un proyecto para un cliente, no podemos fallar en los plazos acordados, teniendo que desarrollar el software en el plazo asignado sin comprometer la calidad de este.
+### Cumplimiento de plazos: 
+El software debe ser entregado dentro de los tiempos acordados, sin comprometer la calidad de la solución final.
