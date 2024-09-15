@@ -2,13 +2,20 @@
 
 - **Descripción:** Como usuario, quiero poder cargar un archivo ZIP que contenga múltiples imágenes DICOM, para que pueda ver todas las imágenes de una vez y facilitar la visualización de series de imágenes.
 - **Criterios de aceptación:**
- 1. Dado que el usuario selecciona un archivo ZIP, cuando se sube el archivo, entonces el sistema debe extraer todas las imágenes DICOM y cargarlas en la interfaz.
- 2. Dado que las imágenes DICOM están cargadas, cuando el usuario navega a través de ellas, entonces deben ser visibles en el visor y poder ser manipuladas.
+ - 1. Dado que el usuario selecciona un archivo ZIP, cuando se sube el archivo, entonces el sistema debe extraer todas las imágenes DICOM y cargarlas en la interfaz.
+ - 2. Dado que las imágenes DICOM están cargadas, cuando el usuario navega a través de ellas, entonces deben ser visibles en el visor y poder ser manipuladas.
 
 
 ## HU002 - Navegación entre Imágenes DICOM
 
 - **Descripción:** Como usuario, quiero poder navegar entre diferentes imágenes DICOM dentro de una serie, para poder comparar y analizar imágenes fácilmente.
 - **Criterios de aceptación:**
-1. Dado que el usuario tiene múltiples imágenes DICOM cargadas, cuando navega utilizando las flechas de navegación o un control deslizante, entonces debe cambiar la imagen mostrada en la vista principal.
-2. Dado que una imagen está activa, cuando el usuario la selecciona, entonces debe mostrarse en la vista principal y las imágenes anteriores y siguientes deben ser accesibles como miniaturas.
+ - 1. Dado que el usuario tiene múltiples imágenes DICOM cargadas, cuando navega utilizando las flechas de navegación o un control deslizante, entonces debe cambiar la imagen mostrada en la vista principal.
+ - 2. Dado que una imagen está activa, cuando el usuario la selecciona, entonces debe mostrarse en la vista principal y las imágenes anteriores y siguientes deben ser accesibles como miniaturas.
+
+##HU004 - Aplicación de Filtros y Herramientas de Medición
+
+- **Descripción:** Como usuario, quiero aplicar filtros y herramientas de medición a las imágenes DICOM, para realizar un análisis más detallado y preciso.
+- **Criterios de aceptación:**
+ - 1. Dado que una imagen DICOM está cargada, cuando el usuario selecciona un filtro (e.g., ajuste de contraste, negativo), entonces el filtro debe aplicarse a la imagen mostrada.
+ - 2. Dado que el usuario activa una herramienta de medición, cuando mide áreas o longitudes en la imagen, entonces las medidas deben ser mostradas y guardadas en la interfaz.
