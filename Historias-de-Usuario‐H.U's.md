@@ -79,7 +79,7 @@ Justificación: La navegación entre imágenes implica desarrollar controles de 
    - **Descripción:** Optimizar el proceso de carga de imágenes DICOM desde un archivo ZIP para mejorar el rendimiento.
    - **Tiempo estimado:** 2 horas
    - **Registro en Repositorio:**
-     - **Issue:** [HU002 - Optimización de Carga de Imágenes DICOM](https://github.com/vimsent/GRP-EKELIA-2024-PROYINF/issues/4#issuecomment-2351796983](https://github.com/vimsent/GRP-EKELIA-2024-PROYINF/issues/5#issuecomment-2397626430)
+     - **Issue:** [HU002 - Optimización de Carga de Imágenes DICOM](https://github.com/vimsent/GRP-EKELIA-2024-PROYINF/issues/5#issuecomment-2397626430)
 
 6. **Mantenimiento y Revisiones**
    - **Descripción:** Revisar el código y realizar ajustes según los comentarios del equipo.
