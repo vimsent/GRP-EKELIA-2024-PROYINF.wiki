@@ -6,10 +6,8 @@ Se han desarrollado pruebas unitarias para dos endpoints de la API utilizando el
 
 - **Casos de Prueba:**
  - 1. Prueba 1: Subida de un archivo ZIP válido.
-
-Input: Un archivo ZIP que contiene imágenes DICOM válidas.
-Salida Esperada: Código de respuesta 200 OK y confirmación de que las imágenes fueron cargadas.
+      - Input: Un archivo ZIP que contiene imágenes DICOM válidas.
+      - Salida Esperada: Código de respuesta 200 OK y confirmación de que las imágenes fueron cargadas.
 - 2. Prueba 2: Subida de un archivo no válido.
-
-Input: Un archivo que no es ZIP o no contiene imágenes DICOM válidas.
-Salida Esperada: Código de respuesta 400 Bad Request y mensaje de error.
+      - Input: Un archivo que no es ZIP o no contiene imágenes DICOM válidas.
+      - Salida Esperada: Código de respuesta 400 Bad Request y mensaje de error.
