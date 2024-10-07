@@ -39,7 +39,7 @@
 ### Estimación Total para HU001
 **Tiempo estimado:** 13 horas
 
-## HU002 - Navegación entre Imágenes DICOM
+## [HU002 - Navegación entre Imágenes DICOM](https://github.com/vimsent/GRP-EKELIA-2024-PROYINF/issues/5)
 
 - **Descripción:** Como usuario, quiero poder navegar entre diferentes imágenes DICOM dentro de una serie, para poder comparar y analizar imágenes fácilmente.
 - **Criterios de aceptación:**
