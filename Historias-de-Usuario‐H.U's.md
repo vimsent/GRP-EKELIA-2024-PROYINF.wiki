@@ -55,37 +55,37 @@ Justificación: La navegación entre imágenes implica desarrollar controles de 
    - **Descripción:** Desarrollar la funcionalidad para navegar entre imágenes DICOM utilizando flechas y un control deslizante.
    - **Tiempo estimado:** 3 horas
    - **Registro en Repositorio:**
-     - **Issue:** [HU001 - Implementación de la Función de Carga de ZIP](https://github.com/vimsent/GRP-EKELIA-2024-PROYINF/issues/4#issuecomment-2351793924)
+     - **Issue:** [HU002 - Implementación de Navegación entre Imágene](https://github.com/vimsent/GRP-EKELIA-2024-PROYINF/issues/5#issuecomment-2397622318)
 
 2. **Precarga de Imágenes Adyacentes**
    - **Descripción:** Implementar la funcionalidad para precargar imágenes adyacentes a la actual, asegurando una navegación fluida.
    - **Tiempo estimado:** 2 horas
    - **Registro en Repositorio:**
-     - **Issue:** [HU001 - Desarrollo de la Interfaz de Usuario para la Carga de ZIP](https://github.com/vimsent/GRP-EKELIA-2024-PROYINF/issues/4#issuecomment-2351794416)
+     - **Issue:** [HU002 - Precarga de Imágenes Adyacentes](https://github.com/vimsent/GRP-EKELIA-2024-PROYINF/issues/5#issuecomment-2397624347)
 
-3. **Diseño de Interfaz de Usuario (UI)z**
+3. **Diseño de Interfaz de Usuario (UI)**
    - **Descripción:** Diseñar la interfaz de usuario que permita la navegación intuitiva entre imágenes DICOM.
    - **Tiempo estimado:** 2 horas
    - **Registro en Repositorio:**
-     - **Issue:** [HU001 - Integración de la Carga de Imágenes DICOM en la Interfaz](https://github.com/vimsent/GRP-EKELIA-2024-PROYINF/issues/4#issuecomment-2351795539)
+     - **Issue:** [HU002 - Diseño de Interfaz de Usuario (UI)](https://github.com/vimsent/GRP-EKELIA-2024-PROYINF/issues/5#issuecomment-2397625030)
 
 4. **Pruebas de Funcionalidad de Navegación**
    - **Descripción:** Realizar pruebas para verificar que la navegación entre imágenes funciona correctamente y de manera fluida.
    - **Tiempo estimado:** 1.5 horas
    - **Registro en Repositorio:**
-     - **Issue:** [HU001 - Implementación de Navegación y Manipulación de Imágenes](https://github.com/vimsent/GRP-EKELIA-2024-PROYINF/issues/4#issuecomment-2351796108)
+     - **Issue:** [HU002 - Pruebas de Funcionalidad de Navegación](https://github.com/vimsent/GRP-EKELIA-2024-PROYINF/issues/5#issuecomment-2397625735)
 
 5. **Optimización de Carga de Imágenes DICOM**
    - **Descripción:** Optimizar el proceso de carga de imágenes DICOM desde un archivo ZIP para mejorar el rendimiento.
    - **Tiempo estimado:** 2 horas
    - **Registro en Repositorio:**
-     - **Issue:** [HU001 - Pruebas y Ajustes](https://github.com/vimsent/GRP-EKELIA-2024-PROYINF/issues/4#issuecomment-2351796983)
+     - **Issue:** [HU002 - Optimización de Carga de Imágenes DICOM][(https://github.com/vimsent/GRP-EKELIA-2024-PROYINF/issues/4#issuecomment-2351796983](https://github.com/vimsent/GRP-EKELIA-2024-PROYINF/issues/5#issuecomment-2397626430))
 
 6. **Mantenimiento y Revisiones**
    - **Descripción:** Revisar el código y realizar ajustes según los comentarios del equipo.
    - **Tiempo estimado:** 1 horas
    - **Registro en Repositorio:**
-     - **Issue:** [HU001 - Pruebas y Ajustes](https://github.com/vimsent/GRP-EKELIA-2024-PROYINF/issues/4#issuecomment-2351796983)
+     - **Issue:** [HU002 - Mantenimiento y Revisiones](https://github.com/vimsent/GRP-EKELIA-2024-PROYINF/issues/5#issuecomment-2397632008)
 
 
 ### Estimación Total para HU002
