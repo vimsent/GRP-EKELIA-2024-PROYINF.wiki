@@ -55,7 +55,7 @@ Justificación: La navegación entre imágenes implica desarrollar controles de 
    - **Descripción:** Desarrollar la funcionalidad para navegar entre imágenes DICOM utilizando flechas y un control deslizante.
    - **Tiempo estimado:** 3 horas
    - **Registro en Repositorio:**
-     - **Issue:** [HU002 - Implementación de Navegación entre Imágene](https://github.com/vimsent/GRP-EKELIA-2024-PROYINF/issues/5#issuecomment-2397622318)
+     - **Issue:** [HU002 - Implementación de Navegación entre Imágenes](https://github.com/vimsent/GRP-EKELIA-2024-PROYINF/issues/5#issuecomment-2397622318)
 
 2. **Precarga de Imágenes Adyacentes**
    - **Descripción:** Implementar la funcionalidad para precargar imágenes adyacentes a la actual, asegurando una navegación fluida.
@@ -90,15 +90,6 @@ Justificación: La navegación entre imágenes implica desarrollar controles de 
 
 ### Estimación Total para HU002
 **Tiempo estimado:** 11,5 horas
-
-
-
-
-
-
-
-
-
 
 ## HU003 - Aplicación de Filtros y Herramientas de Medición
 
