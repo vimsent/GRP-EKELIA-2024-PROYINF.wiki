@@ -11,3 +11,15 @@ Se han desarrollado pruebas unitarias para dos endpoints de la API utilizando el
 - 2. Prueba 2: Subida de un archivo no válido.
       - Input: Un archivo que no es ZIP o no contiene imágenes DICOM válidas.
       - Salida Esperada: Código de respuesta 400 Bad Request y mensaje de error.
+
+
+## Diseño de Pruebas
+Cada caso de prueba ha sido diseñado utilizando clases de equivalencia y valores frontera. A continuación, se presentan los detalles de cada prueba:
+
+- **Prueba 1:** Subida de un archivo ZIP válido
+ - Input: Archivo images.zip (contiene imágenes DICOM válidas).
+ - Salida Esperada: Código de respuesta 200 OK, mensaje de éxito.
+
+- **Prueba 2:** Subida de un archivo no válido
+ - Input: Archivo not_a_zip.txt (no es un archivo ZIP).
+ - Salida Esperada: Código de respuesta 400 Bad Request, mensaje de error.
