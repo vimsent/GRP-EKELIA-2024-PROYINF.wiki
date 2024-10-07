@@ -2,7 +2,7 @@
 En esta wiki se documentarán los avances realizados para llevar a cabo el proyecto junto a la información relevante y consideraciones para la solución que se ofrecerá al cliente.
 
 ## Hito 3
-Este hito se centra en el diseño y documentación de pruebas unitarias para el proyecto. Se busca asegurar la funcionalidad de los endpoints de la API, así como reportar los resultados de la ejecución de las pruebas. Además, se incorporan nuevas historias de usuario priorizadas, lo que implica desarrollar el código correspondiente y documentar cada tarea realizada.
+Este hito se centra en el diseño y documentación de [pruebas unitarias para el proyecto](https://github.com/vimsent/GRP-EKELIA-2024-PROYINF/wiki/Testing). Se busca asegurar la funcionalidad de los endpoints de la API, así como reportar los resultados de la ejecución de las pruebas. Además, se incorporan nuevas historias de usuario priorizadas, lo que implica desarrollar el código correspondiente y documentar cada tarea realizada.
 [Historia de Usuario implementada](https://github.com/vimsent/GRP-EKELIA-2024-PROYINF/wiki/Historias-de-Usuario‐H.U's#hu002---navegación-entre-imágenes-dicom)
 
 ## Hito 2
