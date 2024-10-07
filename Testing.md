@@ -1,6 +1,6 @@
 Se han desarrollado pruebas unitarias para dos endpoints de la API utilizando el framework unittest. A continuación, se presenta el detalle de los endpoints seleccionados y los casos de prueba implementados.
 
-## [Endpoint 1: /upload (Subida de archivos ZIP)] (test)
+## [Endpoint 1: /upload (Subida de archivos ZIP)](https://github.com/vimsent/GRP-EKELIA-2024-PROYINF/tree/main/test)
 
 - **Descripción:** Este endpoint permite al usuario subir archivos ZIP que contienen imágenes DICOM para ser cargadas en la interfaz.
 
