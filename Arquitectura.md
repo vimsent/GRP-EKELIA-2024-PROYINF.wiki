@@ -16,12 +16,12 @@ En esta fase, se realizó una evaluación de la arquitectura general de nuestra 
 
  3. **Usabilidad:** Se diseñó una interfaz simple pero potente, con barras de progreso que indican la posición dentro de la serie de imágenes, así como botones y controles deslizantes para una navegación intuitiva.
 
-## - **Análisis de diseño:**
+## **Análisis de diseño:**
 
 Nuestro diseño aborda de manera efectiva los requisitos derivados de los concerns identificados. Sin embargo, aún pueden existir áreas de mejora, especialmente en la optimización del rendimiento cuando se cargan series de imágenes muy grandes. Un cambio propuesto es ajustar la estrategia de caché para manejar mejor la precarga de imágenes.
 
-## - **Trade-offs y riesgos:**
+## **Trade-offs y riesgos:**
 
- 1. **Rendimiento vs Uso de Memoria:** La precarga de imágenes mejora la capacidad de respuesta, pero también aumenta el uso de memoria. Existe el riesgo de que el sistema consuma demasiados recursos en dispositivos con memoria limitada, lo que podría ralentizar otras funciones o causar fallos en el sistema.
+**Rendimiento vs Uso de Memoria:** La precarga de imágenes mejora la capacidad de respuesta, pero también aumenta el uso de memoria. Existe el riesgo de que el sistema consuma demasiados recursos en dispositivos con memoria limitada, lo que podría ralentizar otras funciones o causar fallos en el sistema.
 
- 2. **Escalabilidad vs Complejidad de la Arquitectura:** Implementar escalabilidad en el sistema requiere una mayor complejidad arquitectónica, lo que puede aumentar el tiempo de desarrollo y el riesgo de introducir errores en futuras actualizaciones.
+**Escalabilidad vs Complejidad de la Arquitectura:** Implementar escalabilidad en el sistema requiere una mayor complejidad arquitectónica, lo que puede aumentar el tiempo de desarrollo y el riesgo de introducir errores en futuras actualizaciones.
