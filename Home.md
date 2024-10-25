@@ -1,5 +1,9 @@
 # Wiki Bulcanizaciones Gomes hmnos e hijos y nietos
 En esta wiki se documentarán los avances realizados para llevar a cabo el proyecto junto a la información relevante y consideraciones para la solución que se ofrecerá al cliente.
+## Hito 4
+Este hito se centra en la evaluación de la arquitectura del sistema desarrollado hasta el momento, teniendo en cuenta los concerns más relevantes del cliente. El objetivo es identificar tres concerns que afectan la calidad y las decisiones de diseño de la arquitectura, analizar los trade-offs y riesgos asociados, y proponer mejoras necesarias. Además, se revisan e iteran las Historias de Usuario desarrolladas en los Hitos 2 y 3, incorporando feedback de pruebas anteriores y actualizando tanto el código como los artefactos relacionados.
+- [Historia de Usuario iterada](google.com)
+- Se actualizó la evaluación de la [arquitectura del sistema](https://github.com/vimsent/GRP-EKELIA-2024-PROYINF/wiki/Arquitectura)
 
 ## Hito 3
 Este hito se centra en el diseño y documentación de [pruebas unitarias para el proyecto](https://github.com/vimsent/GRP-EKELIA-2024-PROYINF/wiki/Testing). Se busca asegurar la funcionalidad de los endpoints de la API, así como reportar los resultados de la ejecución de las pruebas. Además, se incorporan nuevas historias de usuario priorizadas, lo que implica desarrollar el código correspondiente y documentar cada tarea realizada.
