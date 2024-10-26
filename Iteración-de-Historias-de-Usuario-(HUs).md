@@ -10,6 +10,7 @@ Los resultados de las pruebas del Hito 3 revelaron áreas de mejora en cuanto a 
 - **Mejoras en la interfaz de usuario:** Se simplificó la barra de progreso para reflejar con mayor precisión la posición actual en la serie de imágenes, y se ajustaron los controles de navegación para facilitar su uso, especialmente en dispositivos con pantallas más pequeñas.
 - **Gestión de archivos ZIP:** Se refactorizó el código para mejorar el manejo de archivos ZIP grandes, asegurando que todas las imágenes se carguen correctamente y puedan ser visualizadas de manera secuencial sin retrasos.
 
+
 Estas modificaciones fueron incorporadas en nuevas versiones de las HUs afectadas, y se registraron en el repositorio con los comentarios correspondientes que explican el trabajo realizado y el tiempo empleado en cada tarea.
 
 ## **Rationale de las decisiones:**
