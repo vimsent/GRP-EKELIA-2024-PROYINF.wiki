@@ -10,4 +10,4 @@ Para este Hito, se implementaron mejoras en las Historias de Usuario basadas en 
 
 
 
-Estas mejoras fueron implementadas en el repositorio y validadas a través de pruebas para asegurar cumplimiento con los estándares de calidad.
+Estas mejoras fueron implementadas en el repositorio y validadas a través de pruebas(documentadas en [inspections](https://github.com/vimsent/GRP-EKELIA-2024-PROYINF/tree/main/inspections)) para asegurar cumplimiento con los estándares de calidad.
