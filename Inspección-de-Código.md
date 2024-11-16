@@ -3,8 +3,8 @@ La inspección de código se llevó a cabo utilizando Sonarcloud, identificando 
 ### Issues Detectados
  ## **Intentionality**
  - **Descripción:** Sonarqube sugiere utilizar una expresión de cadena opcional (optional chaining) en lugar de la estructura actual, que es menos concisa y legible. Este cambio mejora la claridad del código al reducir la cantidad de verificaciones.
- - **Etiquetas: Ninguna.
- - Tipo de Issue:** Code Smell
+ - **Etiquetas:** Ninguna.
+ - **Tipo de Issue:** Code Smell
  - **Impacto en Mantenibilidad:** Menor
  - **Esfuerzo Estimado para Resolver:** 5 minutos
  - **Prioridad:** Baja
