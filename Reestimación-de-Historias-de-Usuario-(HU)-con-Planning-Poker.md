@@ -6,31 +6,31 @@ Para este Hito, se realizó una reestimación de las Historias de Usuario (HU) u
  - 7-11 puntos: Tareas complejas, que incluyen desafíos técnicos o una mayor carga de implementación y pruebas.
 
 ### Reestimación de Historias de Usuario
-1. HU001 - Carga de Imágenes DICOM desde ZIP
+## 1. **HU001 - Carga de Imágenes DICOM desde ZIP**
 
  - **Estimación Original (Hito 2):** 13 horas
  - **Nueva Estimación:** 8 puntos (mayor precisión basada en trabajo realizado en Hito 3)
  - **Justificación del Cambio:** La estimación inicial de 13 horas subestimó la complejidad de la integración de carga de ZIP en la interfaz, lo que demandó tiempo adicional en pruebas. Sin embargo, la tarea resultó ser de mediana dificultad, pues el framework utilizado simplificó la carga. La nueva estimación refleja mejor la carga real de trabajo.
 
-2. HU002 - Navegación entre Imágenes DICOM
+## 2. **HU002 - Navegación entre Imágenes DICOM**
 
  - **Estimación Original (Hito 2):** 11.5 horas
  - **Nueva Estimación:** 5 puntos
  - **Justificación del Cambio:** La estimación inicial sobrestimó la complejidad de la navegación. En Hito 3, se implementaron componentes de navegación sin mayores contratiempos, y los ajustes realizados fueron menores. La nueva estimación refleja un ajuste a menor complejidad.
 
-3. HU003 - Aplicación de Filtros y Herramientas de Medición
+## 3. **HU003 - Aplicación de Filtros y Herramientas de Medición**
 
  - **Estimación Original (Hito 2):** 6 puntos
  - **Nueva Estimación:** 8 puntos
  - **Justificación del Cambio:** La implementación en Hito 4 demostró que los filtros y herramientas de medición requerían cálculos más precisos y ajustes de interfaz para una experiencia de usuario adecuada. Esta complejidad adicional justifica una estimación más alta, acorde a la carga de trabajo adicional.
 
-4. HU004 - Visualización de Información de la Cabecera del Archivo DICOM
+## 4. **HU004 - Visualización de Información de la Cabecera del Archivo DICOM**
 
  - **Estimación Original (Hito 2):** 4 puntos
  - **Nueva Estimación:** 3 puntos
  - **Justificación del Cambio:** La tarea se simplificó al utilizar bibliotecas que facilitaron el acceso a la información de cabecera. Con el esfuerzo menor requerido para integrar y visualizar estos datos, se ajustó la estimación a la baja.
 
-5. HU005 - Visualización en MPR 2D de Imágenes DICOM
+## 5. **HU005 - Visualización en MPR 2D de Imágenes DICOM**
 
  - **Estimación Original (Hito 2):** 7 puntos
  - **Nueva Estimación:** 10 puntos
