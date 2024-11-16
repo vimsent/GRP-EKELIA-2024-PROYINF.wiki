@@ -1,6 +1,6 @@
 Para este Hito, se implementaron mejoras en las Historias de Usuario basadas en los resultados de la inspección de código y el feedback recibido en hitos anteriores. Las principales correcciones realizadas fueron:
 
-1 . **Uso de Optional Chaining:** Se aplicó optional chaining (?.) en accesos a propiedades opcionales, haciendo el código más conciso y seguro.
+1. **Uso de Optional Chaining:** Se aplicó optional chaining (?.) en accesos a propiedades opcionales, haciendo el código más conciso y seguro.
 
 2. **Corrección de Espaciado:** Se estandarizó el formato del código utilizando herramientas como Prettier y ESLint para asegurar consistencia y legibilidad.
 
