@@ -8,4 +8,6 @@ Para este Hito, se implementaron mejoras en las Historias de Usuario basadas en 
 
 4. **Refactorización General:** Se modularizaron funciones de manejo de eventos y actualización de viewport, haciéndolas más reutilizables y fáciles de mantener.
 
+
+
 Estas mejoras fueron implementadas en el repositorio y validadas a través de pruebas para asegurar cumplimiento con los estándares de calidad.
