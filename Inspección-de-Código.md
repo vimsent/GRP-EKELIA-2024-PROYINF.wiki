@@ -21,4 +21,4 @@ La inspección de código se llevó a cabo utilizando Sonarcloud, identificando 
  - **Recomendación:** Este issue se considera importante en términos de accesibilidad y será corregido para asegurar que tabIndex solo esté presente en elementos interactivos, mejorando la accesibilidad del proyecto.
 
 ### **Documentación y Recomendaciones:**
-Los resultados de esta inspección, junto con capturas de pantalla de cada issue, se han guardado en la carpeta especial del repositorio denominada “inspections”. Además, se incluirán los cambios recomendados en la próxima versión de código para mejorar la mantenibilidad y accesibilidad, siguiendo las recomendaciones de Sonarqube.
+Los resultados de esta inspección, junto con capturas de pantalla de cada issue, se han guardado en la carpeta especial del repositorio denominada [inspections]{https://github.com/vimsent/GRP-EKELIA-2024-PROYINF/tree/main/inspections}. Además, se incluirán los cambios recomendados en la próxima versión de código para mejorar la mantenibilidad y accesibilidad, siguiendo las recomendaciones de Sonarqube.
