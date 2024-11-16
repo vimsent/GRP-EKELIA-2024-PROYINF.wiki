@@ -2,7 +2,7 @@
 En esta wiki se documentarán los avances realizados para llevar a cabo el proyecto junto a la información relevante y consideraciones para la solución que se ofrecerá al cliente.
 ## Hito 5
 Este hito se enfoca en la entrega de la versión final del proyecto, incluyendo la realización de inspección de código, pruebas de performance y reestimación de Historias de Usuario (HU). Para ello, se realizan las siguientes actividades clave:
-- Inspección de Código con Sonarqube  [![Quality Gate Status](https://sonarcloud.io/api/project_badges/measure?project=Crauli_GRP-EKELIA-2024-PROYINF&metric=alert_status)](https://sonarcloud.io/summary/new_code?id=Crauli_GRP-EKELIA-2024-PROYINF)
+- [Inspección de Código con Sonarqube](https://github.com/vimsent/GRP-EKELIA-2024-PROYINF/wiki/Inspección-de-Código)  [![Quality Gate Status](https://sonarcloud.io/api/project_badges/measure?project=Crauli_GRP-EKELIA-2024-PROYINF&metric=alert_status)](https://sonarcloud.io/summary/new_code?id=Crauli_GRP-EKELIA-2024-PROYINF)
 - Mejoramiento de HU  
 - Pruebas de Carga con Apache JMeter  
 - Volver a estimar HU 
