@@ -10,5 +10,5 @@ Después de esta primera petición, los tiempos de respuesta bajan y se estabili
 
  En general, los resultados muestran que la aplicación funciona bien bajo carga una vez que pasa la etapa inicial. Si la primera respuesta no es un problema crítico para los usuarios, entonces el sistema parece bastante sólido en términos de desempeño. Si sí es un problema, hay margen para hacer ajustes y mejorar esa parte.
 
-Hipervínculo de [loadtest](https://github.com/vimsent/GRP-EKELIA-2024-PROYINF/tree/main/loadtests)
+Los resultados finales de las pruebas se encuentran en [loadtest](https://github.com/vimsent/GRP-EKELIA-2024-PROYINF/tree/main/loadtests)
 
